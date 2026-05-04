@@ -1,0 +1,47 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual Environment
+venv/
+env/
+.venv/
+
+# Environment variables
+.env
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# VS Code
+.vscode/
+
+# PyCharm
+.idea/
+
+# FAISS / Vector DB
+*.faiss
+*.pkl
+
+# Model / embeddings cache
+cache/
+models/
+
+# Gradio temp files
+gradio_cached_examples/
+
+# RAGAS outputs / evaluation results
+outputs/
+results/
+
+# Misc
+*.sqlite3
